@@ -1,30 +1,8 @@
-# Remote job brief — 2026-11-29
+# Remote job brief — 2026-11-30
 
-**3** new matches from 246 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**0** new matches from 244 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Software Engineer Intern 2027 (USA)](https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa) — Pinterest
-
-`We Work Remotely` · posted today · Anywhere in the World · match score 53
-
-**Why it fits:** matches on rag, python, react, backend, c++.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 2. [Commercial Counsel - Germany](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243) — ElevenLabs
-
-`RemoteOK` · posted 1d ago · Europe · match score 13
-
-**Why it fits:** matches on rag, api.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 3. [Appointment Setter](https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257) — Convertros
-
-`RemoteOK` · posted 1d ago · location unspecified · match score 12
-
-**Why it fits:** matches on llm, rest.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
 
 ---
 
