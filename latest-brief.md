@@ -1,14 +1,8 @@
-# Remote job brief — 2026-12-01
+# Remote job brief — 2026-12-03
 
-**1** new match from 251 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**0** new matches from 252 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Full Stack Software Engineer (Python / React)](https://jobspresso.co/job/full-stack-software-engineer-python-react-focal-systems/) — Unknown
-
-`Jobspresso` · posted today · location unspecified · match score 34
-
-**Why it fits:** matches on python, full stack, react.
-
-**Tailoring note:** Lead with the CoDSAI learning portal — Next.js and Node.js, built and deployed end-to-end on Vercel with course management and certificate generation.
+Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
 
 ---
 
