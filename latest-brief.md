@@ -1,8 +1,22 @@
-# Remote job brief — 2026-12-03
+# Remote job brief — 2026-12-04
 
-**0** new matches from 252 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**2** new matches from 252 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
+### 1. [Newsletter Team Co-Lead](https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead) — WeVote
+
+`We Work Remotely` · posted 20d ago · California · match score 13
+
+**Why it fits:** matches on rag, rest.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 2. [Financial Controller 1](https://weworkremotely.com/remote-jobs/wevote-financial-controller-1) — WeVote
+
+`We Work Remotely` · posted 20d ago · California · match score 13
+
+**Why it fits:** matches on rag, api.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
