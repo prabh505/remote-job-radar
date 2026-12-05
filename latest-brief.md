@@ -1,22 +1,46 @@
-# Remote job brief — 2026-12-04
+# Remote job brief — 2026-12-05
 
-**2** new matches from 252 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**5** new matches from 248 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Newsletter Team Co-Lead](https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead) — WeVote
+### 1. [Backend Engineer, Source Code: Repository Services (Ruby)](https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) — GitLab
 
-`We Work Remotely` · posted 20d ago · California · match score 13
+`We Work Remotely` · posted today · Anywhere in the World · match score 31
 
-**Why it fits:** matches on rag, rest.
+**Why it fits:** matches on rag, backend, git, api.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 2. [Junior Performance Marketer (Remote - Ukraine)](https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561) — EverAI
+
+`RemoteOK` · posted 1d ago · Europe · match score 24
+
+**Why it fits:** matches on llm, git, api.
 
 **Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
-### 2. [Financial Controller 1](https://weworkremotely.com/remote-jobs/wevote-financial-controller-1) — WeVote
+### 3. [Software Engineer New Grad, Machine Learning Platform](https://jobspresso.co/job/software-engineer-new-grad-machine-learning-platform-quora/) — Unknown
 
-`We Work Remotely` · posted 20d ago · California · match score 13
+`Jobspresso` · posted today · location unspecified · match score 20
 
-**Why it fits:** matches on rag, api.
+**Why it fits:** matches on machine learning.
+
+**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
+
+### 4. [Business Development Representative](https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553) — Oscilar
+
+`RemoteOK` · posted 1d ago · Latin America · match score 13
+
+**Why it fits:** matches on rag, git.
 
 **Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 5. [Member & Provider Care Specialist](https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545) — Oscar Health
+
+`RemoteOK` · posted 1d ago · Worldwide · match score 13
+
+**Why it fits:** matches on full stack.
+
+**Tailoring note:** Lead with the CoDSAI learning portal — Next.js and Node.js, built and deployed end-to-end on Vercel with course management and certificate generation.
 
 ---
 
