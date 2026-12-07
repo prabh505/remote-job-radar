@@ -136,7 +136,6 @@ Format: `Company — Title — URL`. Cumulative across runs; entries older than 
 
 ## 2026-12-07
 - Taskade — AI Forward Deployed Engineer — https://wellfound.com/jobs/5184519-ai-forward-deployed-engineer
-- Xperteez Technology — Junior Machine Learning Engineer (Remote, Contract) — https://app.dover.io/apply/job/b0cb887b-de0b-464d-9916-ffae837a7116/
 - Xperteez Technology — Junior Data Scientist (Remote, Contract) — https://app.dover.io/apply/job/c68ec7e8-b507-4858-8086-cc2616d3207f/
 - Globalization Partners — Product Management Intern - AI & Analytics — https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003
 - Azodha — Software Engineer — https://wellfound.com/jobs/5135205-software-engineer
