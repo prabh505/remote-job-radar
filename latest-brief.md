@@ -1,8 +1,22 @@
-# Remote job brief — 2026-12-06
+# Remote job brief — 2026-12-07
 
-**0** new matches from 246 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**2** new matches from 246 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
+### 1. [Forward Deployed Engineer (Brisbane)](https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623) — Assignar
+
+`RemoteOK` · posted 2d ago · Oceania · match score 41
+
+**Why it fits:** matches on rag, next.js, sql, full-stack, react.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 2. [Brokerage Growth Associate](https://jobspresso.co/job/brokerage-growth-associate-orchard/) — Unknown
+
+`Jobspresso` · posted today · location unspecified · match score 22
+
+**Why it fits:** matches on rag.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
