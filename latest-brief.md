@@ -1,30 +1,22 @@
-# Remote job brief — 2026-12-09
+# Remote job brief — 2026-12-10
 
-**3** new matches from 238 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**2** new matches from 264 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Associate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) — GitLab
+### 1. [AI Data Analyst (No Experience Required)](https://www.workingnomads.com/job/go/2084688/) — Peroptyx
 
-`We Work Remotely` · posted today · Anywhere in the World · match score 31
-
-**Why it fits:** matches on rag, backend, git, api.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 2. [Data Analyst (No Experience Required) - English and Italian](https://www.workingnomads.com/job/go/2082294/) — Peroptyx
-
-`Working Nomads` · posted today · Italy · match score 16
+`Working Nomads` · posted 1d ago · Canada · match score 16
 
 **Why it fits:** matches on data analyst, git.
 
 **Tailoring note:** Lead with the SQL Q&A Chain project — natural language to executable SQL with read-only guardrails. It shows judgment, not just querying.
 
-### 3. [Entry Level Market Specialist ( Full Training Provide](https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770) — HILLSIDE ASSETS LIMITED
+### 2. [Compliance Analyst Licensing & Records](https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788) — Vega
 
-`RemoteOK` · posted 1d ago · location unspecified · match score 14
+`RemoteOK` · posted 1d ago · Atlanta · match score 13
 
-**Why it fits:** matches on git, rest.
+**Why it fits:** matches on rag, rest.
 
-**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
