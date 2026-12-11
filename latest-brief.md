@@ -1,20 +1,36 @@
-# Remote job brief — 2026-12-10
+# Remote job brief — 2026-12-11
 
-**2** new matches from 264 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**4** new matches from 258 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [AI Data Analyst (No Experience Required)](https://www.workingnomads.com/job/go/2084688/) — Peroptyx
+### 1. [Data Science Intern](https://jobspresso.co/job/data-science-intern-enveda/) — Unknown
 
-`Working Nomads` · posted 1d ago · Canada · match score 16
+`Jobspresso` · posted today · location unspecified · match score 38
 
-**Why it fits:** matches on data analyst, git.
+**Why it fits:** matches on machine learning, data science.
+
+**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
+
+### 2. [Technical Support Engineer Contract](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829) — CertifyOS
+
+`RemoteOK` · posted 1d ago · Bengaluru · match score 31
+
+**Why it fits:** matches on rag, llm, sql, api, rest.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 3. [Product Solutions Engineer](https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825) — Oscilar
+
+`RemoteOK` · posted 1d ago · Latin America · match score 16
+
+**Why it fits:** matches on python, sql, git.
 
 **Tailoring note:** Lead with the SQL Q&A Chain project — natural language to executable SQL with read-only guardrails. It shows judgment, not just querying.
 
-### 2. [Compliance Analyst Licensing & Records](https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788) — Vega
+### 4. [Business Operations & Admin Coordinator](https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848) — D2B
 
-`RemoteOK` · posted 1d ago · Atlanta · match score 13
+`RemoteOK` · posted 1d ago · location unspecified · match score 15
 
-**Why it fits:** matches on rag, rest.
+**Why it fits:** matches on rag, git, rest.
 
 **Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
