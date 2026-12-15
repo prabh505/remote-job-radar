@@ -1,8 +1,46 @@
-# Remote job brief — 2026-12-14
+# Remote job brief — 2026-12-15
 
-**0** new matches from 257 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**5** new matches from 255 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
+### 1. [AI Software Engineer](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) — Ensono
+
+`RemoteOK` · posted 1d ago · Europe · match score 50
+
+**Why it fits:** matches on rag, llm, python, sql, full-stack.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 2. [Legal Intern (Summer 2027)](https://jobspresso.co/job/legal-intern-summer-2027-muon-space/) — Unknown
+
+`Jobspresso` · posted today · location unspecified · match score 21
+
+**Why it fits:** matches on rag.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 3. [Enrollment Outreach Coordinator](https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917) — Medsien
+
+`RemoteOK` · posted 1d ago · United States · match score 20
+
+**Why it fits:** matches on llm.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 4. [Inside Sales Representative 2 - Own Quota](https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959) — Adobe
+
+`RemoteOK` · posted 1d ago · Asia · match score 19
+
+**Why it fits:** matches on data science, git.
+
+**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
+
+### 5. [Client Care Analyst – International](https://jobspresso.co/job/client-care-analyst-international-rainfocus-2/) — Unknown
+
+`Jobspresso` · posted today · location unspecified · match score 12
+
+**Why it fits:** matches on api.
+
+**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
 
 ---
 
