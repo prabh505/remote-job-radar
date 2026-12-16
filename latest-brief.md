@@ -1,46 +1,30 @@
-# Remote job brief — 2026-12-15
+# Remote job brief — 2026-12-16
 
-**5** new matches from 255 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**3** new matches from 261 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [AI Software Engineer](https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911) — Ensono
+### 1. [Machine Learning Engineer, PhD Intern](https://jobspresso.co/job/machine-learning-engineer-phd-intern-instacart/) — Unknown
 
-`RemoteOK` · posted 1d ago · Europe · match score 50
+`Jobspresso` · posted today · location unspecified · match score 30
 
-**Why it fits:** matches on rag, llm, python, sql, full-stack.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 2. [Legal Intern (Summer 2027)](https://jobspresso.co/job/legal-intern-summer-2027-muon-space/) — Unknown
-
-`Jobspresso` · posted today · location unspecified · match score 21
-
-**Why it fits:** matches on rag.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 3. [Enrollment Outreach Coordinator](https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917) — Medsien
-
-`RemoteOK` · posted 1d ago · United States · match score 20
-
-**Why it fits:** matches on llm.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 4. [Inside Sales Representative 2 - Own Quota](https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959) — Adobe
-
-`RemoteOK` · posted 1d ago · Asia · match score 19
-
-**Why it fits:** matches on data science, git.
+**Why it fits:** matches on machine learning.
 
 **Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
 
-### 5. [Client Care Analyst – International](https://jobspresso.co/job/client-care-analyst-international-rainfocus-2/) — Unknown
+### 2. [Hefty (WoW Forever) â Artist / Graphic Designer](https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982) — GAMURS Group
 
-`Jobspresso` · posted today · location unspecified · match score 12
+`RemoteOK` · posted 1d ago · Oceania · match score 20
 
-**Why it fits:** matches on api.
+**Why it fits:** matches on rag, generative ai.
 
-**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 3. [Protocol Review Specialist](https://www.workingnomads.com/job/go/2101778/) — Sun Coast Sciences
+
+`Working Nomads` · posted today · Latin America (excluding Costa Rica), Dominican Republic, Philippines, South Africa, Kenya, Nigeria · match score 15
+
+**Why it fits:** matches on rag, api, git.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
