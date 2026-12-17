@@ -1,30 +1,14 @@
-# Remote job brief — 2026-12-16
+# Remote job brief — 2026-12-17
 
-**3** new matches from 261 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**1** new match from 261 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Machine Learning Engineer, PhD Intern](https://jobspresso.co/job/machine-learning-engineer-phd-intern-instacart/) — Unknown
+### 1. [Commercial Account Executive (Korea)](https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036) — ClickHouse
 
-`Jobspresso` · posted today · location unspecified · match score 30
+`RemoteOK` · posted 1d ago · Asia · match score 12
 
-**Why it fits:** matches on machine learning.
+**Why it fits:** matches on rest, api.
 
-**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
-
-### 2. [Hefty (WoW Forever) â Artist / Graphic Designer](https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982) — GAMURS Group
-
-`RemoteOK` · posted 1d ago · Oceania · match score 20
-
-**Why it fits:** matches on rag, generative ai.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
-
-### 3. [Protocol Review Specialist](https://www.workingnomads.com/job/go/2101778/) — Sun Coast Sciences
-
-`Working Nomads` · posted today · Latin America (excluding Costa Rica), Dominican Republic, Philippines, South Africa, Kenya, Nigeria · match score 15
-
-**Why it fits:** matches on rag, api, git.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
 
 ---
 
