@@ -1,8 +1,14 @@
-# Remote job brief — 2026-12-19
+# Remote job brief — 2026-12-20
 
-**0** new matches from 256 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**1** new match from 254 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
+### 1. [Intern – Software Engineer, Agent Platform](https://jobspresso.co/job/intern-software-engineer-agent-platform-rescale/) — Unknown
+
+`Jobspresso` · posted today · location unspecified · match score 12
+
+**Why it fits:** matches on git.
+
+**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
 
 ---
 
