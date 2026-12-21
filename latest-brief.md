@@ -1,14 +1,14 @@
-# Remote job brief — 2026-12-20
+# Remote job brief — 2026-12-21
 
-**1** new match from 254 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**1** new match from 253 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Intern – Software Engineer, Agent Platform](https://jobspresso.co/job/intern-software-engineer-agent-platform-rescale/) — Unknown
+### 1. [Assistant General Counsel](https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308) — Thomson Reuters
 
-`Jobspresso` · posted today · location unspecified · match score 12
+`RemoteOK` · posted 1d ago · Europe · match score 23
 
-**Why it fits:** matches on git.
+**Why it fits:** matches on rag, machine learning, api.
 
-**Tailoring note:** Open with Amazon ML Summer School 2026 selection (top 3,000 of 130,000+) — it is the fastest credential to establish you clear a high screening bar.
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
