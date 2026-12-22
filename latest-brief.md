@@ -1,14 +1,14 @@
-# Remote job brief — 2026-12-21
+# Remote job brief — 2026-12-22
 
 **1** new match from 253 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Assistant General Counsel](https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308) — Thomson Reuters
+### 1. [Machine Learning PhD Intern, Economics](https://jobspresso.co/job/machine-learning-phd-intern-economics-instacart/) — Unknown
 
-`RemoteOK` · posted 1d ago · Europe · match score 23
+`Jobspresso` · posted today · location unspecified · match score 30
 
-**Why it fits:** matches on rag, machine learning, api.
+**Why it fits:** matches on machine learning.
 
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
 
 ---
 
