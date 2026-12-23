@@ -1,14 +1,14 @@
-# Remote job brief — 2026-12-22
+# Remote job brief — 2026-12-23
 
-**1** new match from 253 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**1** new match from 242 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Machine Learning PhD Intern, Economics](https://jobspresso.co/job/machine-learning-phd-intern-economics-instacart/) — Unknown
+### 1. [Salesforce Administrator](https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386) — Absorb
 
-`Jobspresso` · posted today · location unspecified · match score 30
+`RemoteOK` · posted 1d ago · Calgary · match score 13
 
-**Why it fits:** matches on machine learning.
+**Why it fits:** matches on rag, rest.
 
-**Tailoring note:** Lead with the Kaggle record — Notebooks Expert (top 2.5%), 4th of 371 teams on SPR 2026, 12th of 4,540 on WiDS. Competition placings beat listing frameworks.
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
