@@ -1,12 +1,20 @@
-# Remote job brief — 2026-12-23
+# Remote job brief — 2026-12-24
 
-**1** new match from 242 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**2** new matches from 241 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Salesforce Administrator](https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386) — Absorb
+### 1. [GCP Cloud Administrator](https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429) — Rackspace
 
-`RemoteOK` · posted 1d ago · Calgary · match score 13
+`RemoteOK` · posted 1d ago · Asia · match score 25
 
-**Why it fits:** matches on rag, rest.
+**Why it fits:** matches on rag, sql.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+
+### 2. [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) — CrowdStrike
+
+`RemoteOK` · posted 1d ago · Asia · match score 21
+
+**Why it fits:** matches on rag, api.
 
 **Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
