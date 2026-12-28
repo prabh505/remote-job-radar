@@ -1,14 +1,8 @@
-# Remote job brief — 2026-12-27
+# Remote job brief — 2026-12-28
 
-**1** new match from 232 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**0** new matches from 227 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-### 1. [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) — SkyCell AG
-
-`RemoteOK` · posted 1d ago · location unspecified · match score 45
-
-**Why it fits:** matches on llm, sql, full-stack, full stack, backend.
-
-**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
+Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
 
 ---
 
