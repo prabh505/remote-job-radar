@@ -1,8 +1,14 @@
-# Remote job brief — 2027-01-01
+# Remote job brief — 2027-01-02
 
-**0** new matches from 220 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
+**1** new match from 220 postings across 6 boards. [LinkedIn](https://www.linkedin.com/in/prabhpreet-singh-749b64322/) · [GitHub](https://github.com/prabh505)
 
-Nothing cleared the bar today. That is a real result, not a failure — the filters reject senior roles, US-authorization-only postings, and anything older than three weeks. Thin days happen, especially over weekends.
+### 1. [Actuarial Analyst Intern](https://jobspresso.co/job/actuarial-analyst-intern-coalition/) — Unknown
+
+`Jobspresso` · posted today · location unspecified · match score 23
+
+**Why it fits:** matches on rag, git.
+
+**Tailoring note:** Lead with the CoDSAI RAG pipeline — custom chunking, vector semantic search, Groq/LLaMA inference at ~2s. Name the latency number; it's concrete.
 
 ---
 
